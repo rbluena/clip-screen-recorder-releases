@@ -18,6 +18,15 @@ First public release of Clip Screen Recorder: record your screen and get a verti
 ## Features
 
 - **Watermark.** Remove watermark functionality and enhance preset selection in export settings
+- **Export controls.** The three download buttons now live in a bar fixed to the bottom of the result window, so they never scroll out of view.
+
+# clip-screen-recorder-releases: v1.2.0
+
+## Features
+
+- **Countdown.** There's a Countdown: Off / 3 s / 5 s control in the Recorder's bottom bar. It defaults to 3 s and is remembered between sessions.
+- **Trim bar.** The preview slider is now a timeline with two draggable bars marking where to start and end.
+
 
 ## Good to know
 
