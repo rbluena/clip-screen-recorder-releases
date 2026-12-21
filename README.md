@@ -27,6 +27,13 @@ First public release of Clip Screen Recorder: record your screen and get a verti
 - **Countdown.** There's a Countdown: Off / 3 s / 5 s control in the Recorder's bottom bar. It defaults to 3 s and is remembered between sessions.
 - **Trim bar.** The preview slider is now a timeline with two draggable bars marking where to start and end.
 
+# clip-screen-recorder-releases: v1.3.1
+
+## Features
+
+- **Background.**  Enhance background customization.
+- **Auto zoom-out.** The video begins zoomed out and eases in over about 1.7 s.
+- **Stacked layout.** Stacked layout for cropped video and enhance export settings.
 
 ## Good to know
 
@@ -37,6 +44,6 @@ First public release of Clip Screen Recorder: record your screen and get a verti
 
 ## Install
 
-Download `clip-screen-recorder-1.0.0-setup.exe` below and run it.
+Download `Clip-Screen-Recorder-1.3.1-setup.exe` below and run it.
 
 Feedback and bug reports are welcome in this repository's Issues tab.
