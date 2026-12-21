@@ -35,6 +35,14 @@ First public release of Clip Screen Recorder: record your screen and get a verti
 - **Auto zoom-out.** The video begins zoomed out and eases in over about 1.7 s.
 - **Stacked layout.** Stacked layout for cropped video and enhance export settings.
 
+# clip-screen-recorder-releases: v1.3.2
+
+## Fixes
+
+- Background was invisible at 0 padding
+- Background lagging
+___
+
 ## Good to know
 
 - Windows 10/11 (64-bit).
