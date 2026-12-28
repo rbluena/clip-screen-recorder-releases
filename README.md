@@ -41,6 +41,17 @@ First public release of Clip Screen Recorder: record your screen and get a verti
 
 - Background was invisible at 0 padding
 - Background lagging
+
+# clip-screen-recorder-releases: v2.1.0
+
+## Features
+
+- **Editor window:**  one video track to reorder, split, trim and join clips, including screen, camera-only and imported videos.
+- **Audio:**  upload music or voice-over, set volume, and lower music while you speak.
+- **Facecam update:**  replace it with another video, and change its shape, size and position per section.
+- **Labels & stickers:**  A label can be Text, Sticker or Text + sticker side by side. Text is always white, on a background colour you choose.
+- **Preview and zoom:**  ⛶ Preview plays the edited video full screen from the start, with play, a seek bar and Esc to exit.
+- **Aspect ratios:**  added 3:4, 2:3, 10:16, 16:10, 3:2, 4:3, 5:4, 1.91:1, 2:1 and 21:9. The list is grouped into Tall, Square and Wide, with a short note on what each is for, in both the editor and the recorder options.
 ___
 
 ## Good to know
